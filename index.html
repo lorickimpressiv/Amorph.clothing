@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMORPH</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 700px;
+      width: 100%;
+    }
+
+    .logo {
+      font-size: 3rem;
+      letter-spacing: 10px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      color: #bdbdbd;
+      line-height: 1.7;
+      margin-bottom: 35px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      color: #fff;
+      border: 1px solid #fff;
+      padding: 15px 20px;
+      transition: 0.3s ease;
+      font-size: 1rem;
+      letter-spacing: 1px;
+    }
+
+    .btn:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    .footer {
+      font-size: 0.85rem;
+      color: #7d7d7d;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 600px) {
+      .logo {
+        font-size: 2.2rem;
+        letter-spacing: 6px;
+      }
+
+      .subtitle {
+        font-size: 0.95rem;
+      }
+
+      .btn {
+        padding: 14px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">AMORPH</div>
+
+    <div class="subtitle">
+      AMORPH steht für Formlosigkeit, Wandel und Identität ohne feste Grenzen.
+      Eine Brand zwischen Dunkelheit, Minimalismus und Ausdruck.
+      <br><br>
+      Neue Pieces folgen bald.
+    </div>
+
+    <div class="buttons">
+      <a href="#" class="btn">SHOP — COMING SOON</a>
+      <a href="https://instagram.com/" class="btn" target="_blank">INSTAGRAM</a>
+      <a href="mailto:deinemail@example.com" class="btn">KONTAKT</a>
+    </div>
+
+    <div class="footer">
+      © 2026 AMORPH <br>
+      Alle Rechte vorbehalten
+    </div>
+  </div>
+</body>
+</html>
